@@ -24,6 +24,6 @@ Fiture of modz<br/>
 ⭐ And many more Fiture<br/><br/>
 
 If you interested <br/>
-Contact on telegram @[Core717](t.me/core717)<br/>
+Contact on telegram @[Core717](http://t.me/core717)<br/>
 Price by DM only<br/>
 ![Screenshot_2023-03-02-11-37-54-472_com mobile legends](https://user-images.githubusercontent.com/126903483/222786059-d12b9821-905c-422e-8a59-480dc02f4747.jpg)
